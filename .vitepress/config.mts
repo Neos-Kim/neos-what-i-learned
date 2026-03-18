@@ -4,7 +4,7 @@ export default defineConfig({
   title: "Neos - What I Learned",
   description: "My stockpile of byte-sized (yes, it's a pun) lessons on analytics and coding",
   base: '/neos-what-i-learned/',
-  appearance: false,
+  appearance: 'dark',
 
   themeConfig: {
     nav: [
