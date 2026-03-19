@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "Neos"
   text: "What I Learned"
-  tagline: "My stockpile of byte-sized lessons on analytics and coding"
+  tagline: "My stockpile of byte-sized (get it?) lessons on analytics and coding"
   image:
     src: /logo.svg
     alt: Neos Learning Blog
