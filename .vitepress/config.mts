@@ -20,16 +20,36 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: 'Trajectory', link: '/docker/trajectory' },
-            { text: 'Lesson 1.1', link: '/docker/lesson-1-1' },
-            { text: 'Lesson 1.2', link: '/docker/lesson-1-2' },
-            { text: 'Lesson 1.3', link: '/docker/lesson-1-3' },
-            { text: 'Lesson 1.4', link: '/docker/lesson-1-4' },
-            { text: 'Lesson 1.5', link: '/docker/lesson-1-5' },
-            { text: 'Lesson 2.1', link: '/docker/lesson-2-1' },
-            { text: 'Lesson 2.2', link: '/docker/lesson-2-2' },
-            { text: 'Lesson 2.3', link: '/docker/lesson-2-3' },
-            { text: 'Lesson 2.4', link: '/docker/lesson-2-4' },
-            { text: 'Lesson 2.5', link: '/docker/lesson-2-5' }
+            { text: "Unit 1: Docker Basics",
+              collapsed: true,
+              items: [
+                { text: 'Lesson 1.1', link: '/docker/lesson-1-1' },
+                { text: 'Lesson 1.2', link: '/docker/lesson-1-2' },
+                { text: 'Lesson 1.3', link: '/docker/lesson-1-3' },
+                { text: 'Lesson 1.4', link: '/docker/lesson-1-4' },
+                { text: 'Lesson 1.5', link: '/docker/lesson-1-5' }
+              ]
+            },
+            { text: "Unit 2: Building Images",
+              collapsed: true,
+              items: [
+                { text: 'Lesson 2.1', link: '/docker/lesson-2-1' },
+                { text: 'Lesson 2.2', link: '/docker/lesson-2-2' },
+                { text: 'Lesson 2.3', link: '/docker/lesson-2-3' },
+                { text: 'Lesson 2.4', link: '/docker/lesson-2-4' },
+                { text: 'Lesson 2.5', link: '/docker/lesson-2-5' }
+              ]
+            },
+            { text: "Unit 3: Data Persistance",
+              collapsed: true,
+              items: [
+                { text: 'Lesson 3.1', link: '/docker/lesson-3-1' },
+                { text: 'Lesson 3.2', link: '/docker/lesson-3-2' },
+                { text: 'Lesson 3.3', link: '/docker/lesson-3-3' },
+                { text: 'Lesson 3.4', link: '/docker/lesson-3-4' },
+                { text: 'Lesson 3.5', link: '/docker/lesson-3-5' }
+              ]
+            }
           ]
         }
       ]
