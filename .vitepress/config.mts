@@ -10,14 +10,13 @@ export default defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Modules', link: '/modules' },
-      { text: 'Docker', link: '/docker/trajectory' }
     ],
 
     sidebar: {
       '/docker/': [
         {
           text: 'Docker',
-          collapsed: false,
+          collapsed: true,
           items: [
             { text: 'Trajectory', link: '/docker/trajectory' },
             { text: "Unit 1: Docker Basics",
@@ -52,11 +51,32 @@ export default defineConfig({
             }
           ]
         }
+      ],
+      '/gamearch/': [
+        {
+          text: 'Multiplayer Architecture',
+          collapsed: false,
+          items: [
+            {text: 'Trajectory', link: '/gamearch/trajectory'},
+            {
+              text: 'Unit 1: Foundations of Network Games',
+              collapsed: true,
+              items: [
+                {text: 'Lesson 1.1', link: '/gamearch/lesson-1-1'},
+                {text: 'Lesson 1.2', link: '/gamearch/lesson-1-2'},
+                {text: 'Lesson 1.3', link: '/gamearch/lesson-1-3'},
+              ]
+            }
+          ]
+        }
+
       ]
     },
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/Neos-Kim' }
+      { icon: 'github', link: 'https://github.com/Neos-Kim' },
+      { icon: 'bluesky', link: 'https://bsky.app/profile/neos-kim.online' },
+      { icon: 'telegram', link: 'https://t.me/neos_kim' },
     ]
   }
 })

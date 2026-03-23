@@ -18,6 +18,12 @@ hero:
 
 features:
   - icon:
+      src: /game-arch-logo.png
+    title: 🎮 Network Multiplayer Architecture
+    details: Network topologies, state synchronization, latency compensation, and scaling game servers.
+    link: /gamearch/trajectory
+    linkText: Start Learning
+  - icon:
       src: /docker-logo.png
     title: Docker
     details: Containerization fundamentals, Dockerfiles, Compose, networking, security, and deployment.
