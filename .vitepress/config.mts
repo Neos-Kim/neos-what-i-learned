@@ -48,6 +48,16 @@ export default defineConfig({
                 { text: 'Lesson 3.4', link: '/docker/lesson-3-4' },
                 { text: 'Lesson 3.5', link: '/docker/lesson-3-5' }
               ]
+            },
+	    { text: "Unit 4: Docker Networks",
+              collapsed: true,
+              items: [
+                { text: 'Lesson 4.1', link: '/docker/lesson-4-1' },
+                { text: 'Lesson 4.2', link: '/docker/lesson-4-2' },
+                { text: 'Lesson 4.3', link: '/docker/lesson-4-3' },
+                { text: 'Lesson 4.4', link: '/docker/lesson-4-4' },
+                { text: 'Lesson 4.5', link: '/docker/lesson-4-5' }
+              ]
             }
           ]
         }
